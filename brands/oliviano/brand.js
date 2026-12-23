@@ -25,7 +25,7 @@
     colors: { primary: '#5f6838', accent: '#c2562a', cloth: '#dd8258', tag: '#eeb08c', tagink: '#3a2114' },
     fonts: { display: 'IBM Plex Sans Arabic', hand: 'Aref Ruqaa', google: 'family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Aref+Ruqaa:wght@400;700&family=Caveat:wght@600' },
     contact: { phone: '0539080860', phoneLabel: '0539080860', whatsapp: '966539080860', orderUrl: 'https://oliviano.net/', instagram: 'https://www.instagram.com/oliviano_sa/', tiktok: 'https://www.tiktok.com/@olivianosa' },
-    ui: { ar: { go: 'اطلب الحين', cut: 'قطّع', cutHint: 'اسحب على البيتزا عشان تقطّعها', name: 'سمّ طلبك (اختياري)', again: 'اطلب مرة ثانية', phone: 'اتصل بالفرع', ride: 'انزل ووصّلها', pick: 'اختر منطقتك', menu: 'القائمة', call: 'كلّمنا', reset: 'رجّع الكل', base: 'بيتزا', hello: 'السلام عليكم، أبي أطلب:', next: 'التالي', prev: 'السابق' }, en: { base: 'Pizza', reset: 'Reset' } },
+    ui: { ar: { go: 'اطلب الحين', cut: 'قطّع', cutHint: 'اسحب على البيتزا عشان تقطّعها', name: 'سمّ طلبك (اختياري)', again: 'اطلب مرة ثانية', phone: 'اتصل بالفرع', ride: 'انزل ووصّلها', pick: 'اختر منطقتك', menu: 'القائمة', pickIt: 'اخترها', call: 'كلّمنا', reset: 'رجّع الكل', base: 'بيتزا', hello: 'السلام عليكم، أبي أطلب:', next: 'التالي', prev: 'السابق' }, en: { base: 'Pizza', reset: 'Reset' } },
 
     surface: {
       image: 'assets/stone.jpg',
@@ -71,19 +71,19 @@
       title: { ar: 'العروض والجديد', en: 'Offers & news' }, sub: { ar: 'من ثلاجة أوليفيانو', en: 'Fresh off the fridge' },
       list: [
         { img: `${I}post-truffle.webp`, name: { ar: 'موسم الترافل — ٥٥ ر.س', en: 'Truffle season — 55 SAR' } },
-        { img: `${I}post-box.webp`, name: { ar: 'طلب واحد', en: 'One order' } },
-        { img: `${I}post-challenge.webp`, name: { ar: 'عيش التحدي', en: 'Take the challenge' } },
-        { img: `${I}post-road.webp`, name: { ar: 'رفيق الطريق', en: 'Road companion' } },
-        { img: `${I}post-craving.webp`, name: { ar: 'اشتهيت البيتزا؟', en: 'Craving pizza?' } },
+        { img: `${I}post-box.webp`, order: true, name: { ar: 'طلب واحد', en: 'One order' } },
+        { img: `${I}post-challenge.webp`, order: true, name: { ar: 'عيش التحدي', en: 'Take the challenge' } },
+        { img: `${I}post-road.webp`, order: true, name: { ar: 'رفيق الطريق', en: 'Road companion' } },
+        { img: `${I}post-craving.webp`, order: true, name: { ar: 'اشتهيت البيتزا؟', en: 'Craving pizza?' } },
         { name: { ar: 'باقة الحفلات', en: 'Party package' }, title: { ar: 'باقة الحفلات', en: 'Party Package' }, sub: { ar: 'السعر حسب الاختيار', en: 'Price depends on your picks' }, preset: 'pepperoni' },
-        { img: `${I}post-app.webp`, name: { ar: 'طلبك أسهل وأقرب', en: 'Ordering made easier' } },
+        { img: `${I}post-app.webp`, order: true, name: { ar: 'طلبك أسهل وأقرب', en: 'Ordering made easier' } },
       ],
     },
 
     menu: {
       title: { ar: 'المنيو', en: 'Menu' }, sub: { ar: 'كل بيتزا لها طعمها', en: 'Every pizza has its own taste' },
       cats: [
-        { name: { ar: 'بيتزا أوليفيانو', en: 'Pizza' }, items: PIZZAS.map(([id, ar, en, price]) => ({ img: `${I}pizza-${id}.webp`, name: { ar: `بيتزا ${ar}`, en }, price })) },
+        { name: { ar: 'بيتزا أوليفيانو', en: 'Pizza' }, items: PIZZAS.map(([id, ar, en, price]) => ({ img: `${I}pizza-${id}.webp`, preset: id, name: { ar: `بيتزا ${ar}`, en }, price })) },
         { name: { ar: 'المقبلات', en: 'Appetizers' }, items: [{ img: `${I}bites.webp`, name: { ar: 'هالبينو تشيز بايتس', en: 'Jalapeño cheese bites' }, price: 10 }] },
         { name: { ar: 'المشروبات', en: 'Drinks' }, items: [drink('pepsi', 'بيبسي 360', 'Pepsi 360'), drink('sevenup', 'سفن أب 360', '7UP 360'), drink('mirinda', 'ميرندا 360', 'Mirinda 360'), drink('citrus', 'حمضيات 360', 'Citrus 360'), drink('diet', 'بيبسي دايت 360', 'Diet Pepsi 360'), drink('nova', 'ماء نوفا', 'Nova water', 2)] },
       ],

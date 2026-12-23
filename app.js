@@ -19,8 +19,8 @@
   const t = v => v == null ? '' : typeof v === 'object' ? v[L] ?? v[b.langs[0]] : v;
 
   const UI = {
-    ar: { order: 'الطلب', date: 'التاريخ', size: 'المقاس', total: 'الإجمالي', reset: 'ابدأ من جديد', base: 'الأساس', free: 'مجاني', go: 'اطلب دلوقتي', cut: 'اقطع', cutHint: 'اسحب بعرض المنتج عشان تقطّعه', skip: 'تخطي', name: 'سمّي طلبك (اختياري)', slices: 'عدد القطع', down: 'انزل للعروض', sections: 'الأقسام', call: 'كلمنا', follow: 'تابعنا', rights: 'جميع الحقوق محفوظة.', menu: 'القايمة', pick: 'اختار منطقتك', delivered: 'وصل!', again: 'اطلب تاني', phone: 'اتصل واطلب', hello: 'السلام عليكم، عايز أطلب:', items: 'المكونات', light: 'الإضاءة', auto: 'تلقائي', day: 'نهار', evening: 'مغرب', night: 'ليل', isNew: 'جديد', close: 'إغلاق', next: 'اللي بعده', prev: 'اللي قبله', only: 'فقط', details: 'تفاصيل الفاتورة', ride: 'انزل ووصّلها', site: 'إتمام الطلب', without: 'بدون', choose: 'الاختيار', slicing: 'التقطيع', packing: 'التغليف', riding: 'التوصيل', finish: 'إتمام الطلب', steps: 'خطوات الطلب', readyWa: 'طلبك جاهز، باقي بياناتك بس', deliver: 'توصيل', pickup: 'استلام من الفرع', fullname: 'الاسم', mobile: 'رقم الجوال', district: 'الحي', street: 'الشارع ورقم المبنى', mark: 'علامة مميزة (اختياري)', note: 'ملاحظات (اختياري)', confirm: 'أكّد الطلب', badMobile: 'اكتب رقم جوال صحيح', way: 'طريقة الاستلام', address: 'العنوان', sentTitle: 'باقي ضغطة واحدة', sentText: 'طلبك مكتوب كامل في واتساب. اضغط إرسال وبيوصل للفرع.', openWa: 'افتح واتساب', feeNote: 'رسوم التوصيل وطريقة الدفع يأكدها لك الفرع.', readySite: 'طلبك جاهز، كمّله وادفع من الموقع' },
-    en: { order: 'Order', date: 'Date', size: 'Size', total: 'Total', reset: 'Start over', base: 'Base', free: 'Free', go: 'Order now', cut: 'Slice', cutHint: 'Drag across it to slice', skip: 'Skip', name: 'Name it (optional)', slices: 'Slices', down: 'Scroll to offers', sections: 'Sections', call: 'Call us', follow: 'Follow us', rights: 'All rights reserved.', menu: 'Menu', pick: 'Pick your area', delivered: 'Delivered!', again: 'Order again', phone: 'Call to order', hello: 'Hello, I would like to order:', items: 'Items', light: 'Lighting', auto: 'Auto', day: 'Day', evening: 'Evening', night: 'Night', isNew: 'New', close: 'Close', next: 'Next', prev: 'Previous', only: 'Only', details: 'Receipt details', ride: 'Scroll to deliver', site: 'Complete order', without: 'No', choose: 'Choose', slicing: 'Slice', packing: 'Pack', riding: 'Deliver', finish: 'Complete order', steps: 'Order steps', readyWa: 'Your order is ready. We just need your details', deliver: 'Delivery', pickup: 'Pickup', fullname: 'Name', mobile: 'Mobile number', district: 'District', street: 'Street and building', mark: 'Landmark (optional)', note: 'Notes (optional)', confirm: 'Confirm order', badMobile: 'Enter a valid mobile number', way: 'Method', address: 'Address', sentTitle: 'One tap left', sentText: 'Your full order is written in WhatsApp. Press send and the branch gets it.', openWa: 'Open WhatsApp', feeNote: 'The branch will confirm the delivery fee and payment method.', readySite: 'Your order is ready. Complete and pay online' },
+    ar: { order: 'الطلب', date: 'التاريخ', size: 'المقاس', total: 'الإجمالي', reset: 'ابدأ من جديد', base: 'الأساس', free: 'مجاني', go: 'اطلب دلوقتي', cut: 'اقطع', cutHint: 'اسحب بعرض المنتج عشان تقطّعه', skip: 'تخطي', name: 'سمّي طلبك (اختياري)', slices: 'عدد القطع', down: 'انزل للعروض', sections: 'الأقسام', call: 'كلمنا', follow: 'تابعنا', rights: 'جميع الحقوق محفوظة.', menu: 'القايمة', pick: 'اختار منطقتك', delivered: 'وصل!', again: 'اطلب تاني', phone: 'اتصل واطلب', hello: 'السلام عليكم، عايز أطلب:', items: 'المكونات', pickIt: 'اختارها', light: 'الإضاءة', auto: 'تلقائي', day: 'نهار', evening: 'مغرب', night: 'ليل', isNew: 'جديد', close: 'إغلاق', next: 'اللي بعده', prev: 'اللي قبله', only: 'فقط', details: 'تفاصيل الفاتورة', ride: 'انزل ووصّلها', site: 'إتمام الطلب', without: 'بدون', choose: 'الاختيار', slicing: 'التقطيع', packing: 'التغليف', riding: 'التوصيل', finish: 'إتمام الطلب', steps: 'خطوات الطلب', readyWa: 'طلبك جاهز، باقي بياناتك بس', deliver: 'توصيل', pickup: 'استلام من الفرع', fullname: 'الاسم', mobile: 'رقم الجوال', district: 'الحي', street: 'الشارع ورقم المبنى', mark: 'علامة مميزة (اختياري)', note: 'ملاحظات (اختياري)', confirm: 'أكّد الطلب', badMobile: 'اكتب رقم جوال صحيح', way: 'طريقة الاستلام', address: 'العنوان', sentTitle: 'باقي ضغطة واحدة', sentText: 'طلبك مكتوب كامل في واتساب. اضغط إرسال وبيوصل للفرع.', openWa: 'افتح واتساب', feeNote: 'رسوم التوصيل وطريقة الدفع يأكدها لك الفرع.', readySite: 'طلبك جاهز، كمّله وادفع من الموقع' },
+    en: { order: 'Order', date: 'Date', size: 'Size', total: 'Total', reset: 'Start over', base: 'Base', free: 'Free', go: 'Order now', cut: 'Slice', cutHint: 'Drag across it to slice', skip: 'Skip', name: 'Name it (optional)', slices: 'Slices', down: 'Scroll to offers', sections: 'Sections', call: 'Call us', follow: 'Follow us', rights: 'All rights reserved.', menu: 'Menu', pick: 'Pick your area', delivered: 'Delivered!', again: 'Order again', phone: 'Call to order', hello: 'Hello, I would like to order:', items: 'Items', pickIt: 'Choose', light: 'Lighting', auto: 'Auto', day: 'Day', evening: 'Evening', night: 'Night', isNew: 'New', close: 'Close', next: 'Next', prev: 'Previous', only: 'Only', details: 'Receipt details', ride: 'Scroll to deliver', site: 'Complete order', without: 'No', choose: 'Choose', slicing: 'Slice', packing: 'Pack', riding: 'Deliver', finish: 'Complete order', steps: 'Order steps', readyWa: 'Your order is ready. We just need your details', deliver: 'Delivery', pickup: 'Pickup', fullname: 'Name', mobile: 'Mobile number', district: 'District', street: 'Street and building', mark: 'Landmark (optional)', note: 'Notes (optional)', confirm: 'Confirm order', badMobile: 'Enter a valid mobile number', way: 'Method', address: 'Address', sentTitle: 'One tap left', sentText: 'Your full order is written in WhatsApp. Press send and the branch gets it.', openWa: 'Open WhatsApp', feeNote: 'The branch will confirm the delivery fee and payment method.', readySite: 'Your order is ready. Complete and pay online' },
   };
   const u = k => b.ui?.[L]?.[k] ?? UI[L][k];
 
@@ -143,8 +143,8 @@
   function slot() {
     const el = $('#slot');
     if (S.phase === 'idle') el.innerHTML = `<div class="intro"><h1>${esc(t(B.title))}</h1><p>${esc(t(b.tagline))}</p><button class="btn" type="button" id="start">${esc(t(B.cta))}</button></div><a class="down" href="#offers" aria-label="${u('down')}">↓</a>`;
-    else if (S.phase === 'building') el.innerHTML = `<h2 class="slot__h">${esc(t(B.presetsTitle))}</h2>${scroller('presets', B.presets.map(p => `<li><button type="button" data-preset="${p.id}" aria-pressed="${S.preset === p.id}">${presetArt(p.id)}<span>${esc(t(p.name))}</span></button></li>`).join(''), 'ul')}`;
-    else if (S.phase === 'done') el.innerHTML = `${B.cut && S.cuts.length < 4 ? `<p class="hand">${u('cutHint')}</p>` : ''}<button class="tagbtn" type="button" data-act="pack">${esc(t(B.pack))}</button>`;
+    else if (S.phase === 'building') el.innerHTML = `<h2 class="slot__h">${esc(t(B.presetsTitle))}</h2>${scroller('presets', B.presets.map(p => `<li><button type="button" data-preset="${p.id}" aria-pressed="${S.preset === p.id}">${presetArt(p.id)}<span>${esc(t(p.name))}</span>${B.recipeOnly ? `<small>${p.price[S.size]} ${esc(t(b.currency))}</small>` : ''}</button></li>`).join(''), 'ul')}`;
+    else if (S.phase === 'done') el.innerHTML = `${B.cut && S.cuts.length < 4 ? `<p class="hand">${u('cutHint')}</p>` : ''}`;
     else if (S.phase === 'packed') el.innerHTML = `<p class="hand">${u('ride')} ↓</p>`;
     else el.innerHTML = '';
     arrowsFor();
@@ -157,7 +157,8 @@
     const size = B.sizes.find(s => s.id === S.size);
     const line = (n, v) => `<div class="row"><span>${n}</span>${v ? `<b>${v}</b>` : `<em>${B.recipeOnly ? '✓' : u('free')}</em>`}</div>`;
     const btn = edit ? ready() ? `<button class="btn" type="button" data-act="order">${u('go')}</button>` : `<button class="btn btn--wait" type="button" data-act="nudge">${esc(t(B.startFirst))}</button>`
-      : S.phase === 'done' ? `${B.cut && S.cuts.length < 4 ? `<button class="btn" type="button" data-act="cut">${u('cut')}</button>` : ''}<button class="btn btn--ghost" type="button" data-act="pack">${esc(t(B.pack))}</button>`
+      : S.phase === 'done' ? `${B.cut && S.cuts.length < 4 ? `<button class="btn ${S.cuts.length ? 'btn--ghost' : ''}" type="button" data-act="cut">${u('cut')}</button>` : ''}<button class="btn ${B.cut && !S.cuts.length ? 'btn--ghost' : ''}" type="button" data-act="pack">${esc(t(B.pack))}</button>`
+      : S.phase === 'process' ? `<button class="btn btn--ghost" type="button" data-act="skip">${u('skip')}</button>`
       : S.phase === 'packed' ? `<p class="rec__ready">${u(wa ? 'readyWa' : 'readySite')}</p>${finishBtns()}` : '';
     $('#order').innerHTML = `<div class="rec ${open ? 'open' : ''}"><button class="rec__grip" type="button" data-act="grip" aria-expanded="${!!open}" aria-label="${u('details')}"></button><div class="rec__more">
       <div class="rec__logo">${logo()}</div>${b.logo ? `<p class="rec__name">${esc(t(b.name))}</p>` : ''}${S.phase === 'done' && B.process ? `<p class="rec__stamp">${esc(t(B.process.stamp))}</p>` : ''}
@@ -181,7 +182,7 @@
     $('#checkout div').innerHTML = `<form id="details"><h2>${u('finish')}</h2>
       <p class="co__sum"><b>${esc(S.name || t(p.preset?.name) || t(B.product))}</b><strong>${p.total} ${esc(t(b.currency))}</strong></p>${removed().length ? `<p class="co__no">${u('without')}: ${removed().map(i => esc(t(byId(i).name))).join(L === 'ar' ? '، ' : ', ')}</p>` : ''}
       <div class="co__way" role="radiogroup" aria-label="${u('way')}">${['deliver', 'pickup'].map(k => `<label><input type="radio" name="way" value="${k}" ${who.way === k ? 'checked' : ''}><span>${u(k)}</span></label>`).join('')}</div>
-      <div class="co__two">${f('name', 'text', true, 'name')}${f('mobile', 'tel', true, 'tel')}</div><fieldset class="co__two" ${who.way === 'pickup' ? 'disabled' : ''}>${f('district', 'text', true, 'address-level3')}${f('street', 'text', true, 'street-address')}${f('mark', 'text', false)}</fieldset>${f('note', 'text', false)}
+      <div class="co__two">${f('name', 'text', true, 'name')}${f('mobile', 'tel', true, 'tel')}</div><fieldset class="co__two" ${who.way === 'pickup' ? 'disabled' : ''}>${f('street', 'text', true, 'street-address')}${f('district', 'text', true, 'address-level3')}${f('mark', 'text', false)}</fieldset>${f('note', 'text', false)}
       <p class="co__fee">${u('feeNote')}</p><div class="co__go"><button class="btn">${u('confirm')}</button></div></form>`;
     if (!$('#checkout').open) $('#checkout').showModal();
   }
@@ -198,7 +199,7 @@
   function dishes() {
     $$('[data-cat]').forEach((c, i) => c.ariaSelected = i === cat);
     const it = b.menu.cats[cat].items;
-    $('#dishes').innerHTML = scroller(`dishes ${it.length > 5 ? 'two' : ''}`, it.map((d, i) => `<li style="--j:${[0, -5, 4, -2, 3][i % 5]}px;--t:${[-1, .8, -.6, 1.1, -.4][i % 5]}deg"><span class="plate"><img src="${d.img}" alt="" loading="lazy"></span><span class="ptag"><b>${esc(t(d.name))}</b>${t(d.size) ? `<i class="hand">${esc(t(d.size))}</i>` : ''}<strong>${d.price} <small>${esc(t(b.currency))}</small></strong></span></li>`).join(''), 'ul');
+    $('#dishes').innerHTML = scroller(`dishes ${it.length > 5 ? 'two' : ''}`, it.map((d, i) => `<li style="--j:${[0, -5, 4, -2, 3][i % 5]}px;--t:${[-1, .8, -.6, 1.1, -.4][i % 5]}deg">${d.preset ? `<button type="button" data-start="${d.preset}">` : ''}<span class="plate"><img src="${d.img}" alt="" loading="lazy"></span><span class="ptag"><b>${esc(t(d.name))}</b>${t(d.size) ? `<i class="hand">${esc(t(d.size))}</i>` : ''}<strong>${d.price} <small>${esc(t(b.currency))}</small></strong></span>${d.preset ? `<span class="pick">${u('pickIt')}</span></button>` : ''}</li>`).join(''), 'ul');
     arrowsFor();
   }
 
@@ -206,7 +207,8 @@
     const g = b.branches.groups[area?.g ?? 0];
     $('#cloth').hidden = !b.branches.map;
     $('#cloth').innerHTML = `${mapSVG()}<div class="cloth__tags"><b>${esc(t(g.name))}</b>${g.areas.map(a => `<span>${esc(t(a))}</span>`).join('')}</div>`;
-    $('#areas').innerHTML = `<p class="hand">${u('pick')}</p>${b.branches.groups.map((g, i) => g.areas.map((a, j) => `<button type="button" data-area="${i}.${j}" aria-pressed="${area?.g === i && area.j === j}">${esc(t(a))}</button>`).join('')).join('')}`;
+    if (b.branches.groups.flatMap(x => x.areas).length < 2) $('#areas').outerHTML = `<a class="btn branch__call" href="${tel}">${u('phone')}</a>`;
+    else $('#areas').innerHTML = `<p class="hand">${u('pick')}</p>${b.branches.groups.map((g, i) => g.areas.map((a, j) => `<button type="button" data-area="${i}.${j}" aria-pressed="${area?.g === i && area.j === j}">${esc(t(a))}</button>`).join('')).join('')}`;
   }
 
   /* ---------- البناء ---------- */
@@ -228,7 +230,11 @@
     $$(`#obj [data-item="${id}"]`).forEach(n => { n.classList.add('leave'); setTimeout(() => n.remove(), calm ? 0 : 250); });
   }
   function toggle(id) { if (S.phase !== 'building') return; S.items.has(id) ? remove(id) : add(id); if (!S.items.size && !B.recipeOnly) S.preset = null; markPreset(); syncChips(); order(); }
-  const markPreset = () => $$('[data-preset]').forEach(x => x.ariaPressed = x.dataset.preset === S.preset);
+  const markPreset = () => $$('[data-preset]').forEach(x => {
+    if (!(x.ariaPressed = x.dataset.preset === S.preset) || x.dataset.preset !== S.preset) return;
+    const s = x.closest('.scr__t'), a = x.getBoundingClientRect(), c = s.getBoundingClientRect();
+    s.scrollBy({ left: a.x + a.width / 2 - c.x - c.width / 2, behavior: calm ? 'auto' : 'smooth' });
+  });
   async function usePreset(id) {
     const me = ++run;
     [...S.items].forEach(remove);
@@ -238,6 +244,13 @@
     for (const i of items) { await wait(260); if (me !== run || S.phase !== 'building' || !S.items.has(i)) { if (me !== run || S.phase !== 'building') break; continue; } if (!$(`#obj [data-item="${i}"]:not(.leave)`)) add(i); }
   }
   function reset() { run++; const l = S.phase === 'idle' ? 'idle' : 'building'; S = fresh(); S.phase = l; $('#journey').hidden = true; $('#carrier').className = 'carrier'; $('#carrier').style.transform = ''; $('#obj').innerHTML = objHTML([], false); setPhase(l); if (B.recipeOnly && l === 'building') usePreset(B.presets[0].id); else panel(); }
+
+  function start(id) {
+    if (S.phase !== 'idle' && S.phase !== 'building') reset();
+    if (S.phase === 'idle') { setPhase('building'); $('#obj').innerHTML = objHTML(S.items, false); }
+    id ||= B.recipeOnly && !S.preset && B.presets[0].id; // اختيار الزائر مايتمسحش
+    if (id) usePreset(id);
+  }
 
   async function process() {
     run++; const me = run;
@@ -251,7 +264,7 @@
       if (me !== run) return;
       $('#obj').innerHTML = objHTML(S.items, true);
       tm.hidden = false; $('#ring').style.animationDuration = `${B.process.seconds}s`;
-      for (let s = B.process.seconds; s > 0 && me === run; s--) { $('#timer b').textContent = `0:${String(s).padStart(2, '0')}`; await wait(1000); }
+      for (let s = B.process.seconds; s > 0 && me === run && !S.skip; s--) { $('#timer b').textContent = `0:${String(s).padStart(2, '0')}`; await wait(1000); }
       $('#timer').hidden = true; if (me !== run) return;
       $('#carrier').classList.remove('away'); await wait(800); $('#carrier').classList.remove('peeled');
     } else $('#obj').innerHTML = objHTML(S.items, true);
@@ -287,12 +300,12 @@
   function journey() {
     const j = $('#journey'); j.hidden = false; $('#carrier').classList.add('boxed', 'closed');
     const w = j.clientWidth, h = j.clientHeight, sx = L === 'ar' ? -1 : 1, m = Math.min(300, w * .3), foot = w < 600 ? 290 : 230, end = h - foot;
-    const d = `M${w / 2} 0C${w / 2} ${h * .12} ${w / 2 + m * sx} ${h * .1} ${w / 2 + m * sx} ${h * .28}S${w / 2 - m * sx} ${h * .42} ${w / 2 - m * sx} ${h * .58}S${w / 2} ${end - 120} ${w / 2} ${end}`;
+    const d = `M${w / 2} 0C${w / 2} ${h * .12} ${w / 2 + m * sx} ${h * .1} ${w / 2 + m * sx} ${h * .28}S${w / 2 - m * sx} ${h * .42} ${w / 2 - m * sx} ${h * .58}S${w / 2} ${end - 160} ${w / 2} ${end - 44}`;
     j.innerHTML = `<svg width="${w}" height="${h}" aria-hidden="true"><defs><mask id="mk"><path id="reveal" d="${d}" pathLength="1"/></mask></defs><path class="chalk dash" d="${d}" mask="url(#mk)"/>
       <g class="chalk" transform="translate(${w / 2 - m * sx * .9} 90)"><path d="M-46 30V0Q-46-40 0-42Q46-40 46 0V30ZM-22 30V8Q-22-10 0-10Q22-10 22 8V30M-56 30H56"/><text y="58">${esc(t(B.journey.from))}</text></g>
       <g class="chalk" transform="translate(${w / 2} ${end + 95})"><path d="M-62 0V-78H62V0M-78-72L0-134L78-72M-15 0V-42H15V0M-48-62H-26V-42H-48ZM26-62H48V-42H26ZM-92 0H92"/><text y="30">${esc(t(area?.name) || t(B.journey.to))}</text></g></svg>
       <div class="rider" id="rider"><svg viewBox="0 0 130 72" aria-hidden="true"><path d="M26 56H46Q52 38 70 38H92L104 56M36 38H70M92 38L98 12L110 10"/><circle cx="26" cy="58" r="11"/><circle cx="104" cy="58" r="11"/></svg><span>${logo()}</span></div>
-      <div class="arrived" id="arrived"><p class="hand" role="status" style="bottom:${foot + 82}px"></p><div>${finishBtns()}</div></div>`;
+      <div class="arrived" id="arrived"><p class="hand" role="status" style="bottom:${foot + 126}px"></p><div>${finishBtns()}</div></div>`;
     ride();
   }
   function ride() {
@@ -327,15 +340,16 @@
     e.onscroll = up; up();
   }));
 
-  const ACT = { order: process, cut: () => cut([0, 90, 45, 135].find(a => !S.cuts.some(c => Math.min(Math.abs(c - a), 180 - Math.abs(c - a)) < 12)) ?? 0), pack, checkout() { checkout(); checkMobile($('[name=mobile]')); }, reset() { reset(); $('#builder').scrollIntoView(); }, nudge() { S.group = B.required; panel(); $('#panel').animate([{ translate: '0' }, { translate: '-6px' }, { translate: '6px' }, { translate: '0' }], 300); }, grip() { const o = $('.rec').classList.toggle('open'); $('.rec__grip').ariaExpanded = o; } };
+  const ACT = { order: process, cut: () => cut([0, 90, 45, 135].find(a => !S.cuts.some(c => Math.min(Math.abs(c - a), 180 - Math.abs(c - a)) < 12)) ?? 0), pack, skip() { S.skip = true; $('#timer').hidden = true; }, checkout() { checkout(); checkMobile($('[name=mobile]')); }, reset() { reset(); $('#builder').scrollIntoView(); }, nudge() { S.group = B.required; panel(); $('#panel').animate([{ translate: '0' }, { translate: '-6px' }, { translate: '6px' }, { translate: '0' }], 300); }, grip() { const o = $('.rec').classList.toggle('open'); $('.rec__grip').ariaExpanded = o; } };
 
   let dragged = false;
   app.addEventListener('submit', e => { e.preventDefault(); send(e.target); });
-  app.addEventListener('input', e => { if (e.target.name === 'mobile') checkMobile(e.target); if (e.target.name === 'way') { who.way = e.target.value; $('#details fieldset').disabled = who.way === 'pickup'; } });
+  app.addEventListener('input', e => { if (e.target.form?.id === 'details') who[e.target.name] = e.target.value; if (e.target.name === 'mobile') checkMobile(e.target); if (e.target.name === 'way') { who.way = e.target.value; $('#details fieldset').disabled = who.way === 'pickup'; } });
   app.addEventListener('click', e => {
     const el = e.target.closest('button,a,[data-pin]'); if (!el) return;
     const d = el.dataset;
-    if (el.id === 'start') { setPhase('building'); if (B.recipeOnly) { $('#obj').innerHTML = objHTML(S.items, false); usePreset(B.presets[0].id); } }
+    if (el.id === 'start') start();
+    else if ('start' in d) { el.closest('dialog')?.close(); start(d.start); $('#builder').scrollIntoView(); }
     else if (el.id === 'lang') { L = L === 'ar' ? 'en' : 'ar'; const y = scrollY; page(); scrollTo({ top: y, behavior: 'instant' }); }
     else if (el.id === 'burger') { const o = $('.bar').classList.toggle('open'); el.ariaExpanded = o; }
     else if (el.id === 'light') { const m = ['auto', 'day', 'evening', 'night']; light = m[(m.indexOf(light) + 1) % 4]; setLight(); }
@@ -347,7 +361,7 @@
     else if (d.cat) { cat = +d.cat; dishes(); }
     else if (d.pin) { area = { g: +d.pin }; branches(); }
     else if (d.area) { const [g, j] = d.area.split('.').map(Number); area = { g, j, name: b.branches.groups[g].areas[j] }; branches(); $(`[data-area="${d.area}"]`).focus({ preventScroll: true }); if (S.phase === 'packed') { order(); journey(); } }
-    else if (d.offer) { $('#zoom div').innerHTML = el.innerHTML; $('#zoom').showModal(); }
+    else if (d.offer) { const o = b.offers.list[d.offer]; $('#zoom div').innerHTML = `${el.innerHTML}${o.order ? `<button class="btn" type="button" data-start>${esc(t(B.cta))}</button>` : `<a class="btn" target="_blank" rel="noreferrer" href="${wa ? `${wa}?text=${encodeURIComponent(`${u('hello')} ${t(o.name)}`)}` : tel}">${u('call')}</a>`}`; $('#zoom').showModal(); }
     else if (d.arr) { const s = $('.scr__t', el.parentElement); s.scrollBy({ left: d.arr * s.clientWidth * .7 * (root.dir === 'rtl' ? -1 : 1), behavior: calm ? 'auto' : 'smooth' }); }
     else if (el.closest('#zoom') || el.matches('.x')) el.closest('dialog').close();
     if (el.closest('#nav')) { $('.bar').classList.remove('open'); $('#burger').ariaExpanded = false; }
